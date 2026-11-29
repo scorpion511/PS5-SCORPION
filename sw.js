@@ -67,6 +67,8 @@ const ASSETS_TO_CACHE = [
   './payloads/webkit-autoloader-installer_v0.7.0-dev-3a34c3b.elf',
   './payloads/nanodns.elf',
   './payloads/vi-patch.elf',
+  './payloads/LeonidaLoader.elf',
+  './payloads/ps5debug-NG_v1.3.3.elf',
   './payloads/NoUpdate.elf',
   './payloads/web-file-mgr-v1.15.elf',
   './payloads/etaHEN.elf', 
