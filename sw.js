@@ -70,7 +70,7 @@ const ASSETS_TO_CACHE = [
   './payloads/ps5debug-NG_v1.3.3.elf',
   './payloads/NoUpdate.elf',
   './payloads/web-file-mgr-v1.15.elf',
-  './payloads/etaHEN.elf', 
+  './payloads/etaHEN-2.6.elf', 
   './payloads/kexp_2026_05_25.bin', 
   './payloads/kstuff.elf', 
   './payloads/shadowmountplus.elf', 
