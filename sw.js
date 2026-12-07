@@ -59,7 +59,7 @@ const ASSETS_TO_CACHE = [
   './offsets/13.60.js',
 
 /* payloads */ 
-  './payloads/webkit-autoloader-installer_v0.8.4.elf',
+  './payloads/webkit-autoloader-installer_v0.9.0.elf',
   './payloads/kstuff-1.15-dr-test6-stable.elf',
   './payloads/webkit-autoloader-installer_v0.5.1.elf',
   './payloads/elfldr-ps5-v0.27-b57d0e9.elf',
